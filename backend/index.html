@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Resume Expert</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/showdown@2.1.0/dist/showdown.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 ATS Resume Expert</h1>
+        <p>Upload your resume, tell us the target job role (optional), and paste a job description (optional) to get instant ATS analysis and optimization tips!</p>
+
+        <div class="form-group">
+            <label for="resumeFile">📂 <b>1. Upload your resume (PDF or DOCX)</b></label>
+            <input type="file" id="resumeFile" accept=".pdf,.docx">
+        </div>
+
+        <div class="form-group">
+            <label for="targetJobRole">🎯 <b>2. Enter the exact job title you are applying for (Optional, but highly recommended for targeted analysis)</b></label>
+            <input type="text" id="targetJobRole" placeholder="e.g., Senior Software Engineer">
+        </div>
+
+        <div class="form-group">
+            <label for="jobDescription">📋 <b>3. Paste Job Description (Optional, but highly recommended for best ATS matching)</b></label>
+            <textarea id="jobDescription" rows="5" placeholder="Paste the full job description here..."></textarea>
+        </div>
+
+        <div class="buttons">
+            <button id="analyzeBtn" class="btn primary">📊 Analyze My Resume</button>
+            <button id="compareBtn" class="btn secondary">🆚 Compare with Sample Resume</button>
+        </div>
+
+        <div id="loading" class="loading-spinner" style="display: none;">
+            <div class="spinner"></div>
+            <p>Analyzing your resume... This may take a moment.</p>
+        </div>
+
+        <div id="results" class="results-section">
+            <h2>Analysis Results</h2>
+            <div id="analysisContent"></div>
+        </div>
+
+        <div class="footer">
+            © ATS Resume Expert | Powered by Groq AI
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
