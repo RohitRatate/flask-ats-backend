@@ -51,7 +51,6 @@ def is_valid_resume(resume_text):
 # Load environment variables from .env
 load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-print(GROQ_API_KEY)
 client = None
 if GROQ_API_KEY:
     try:
